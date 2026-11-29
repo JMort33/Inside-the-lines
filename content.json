@@ -29,11 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Manchester City @ Arsenal",
-      "moneyline": "ARS +135",
-      "total": ""
-    },
-    {
       "matchup": "Ipswich Town @ Coventry City",
       "moneyline": "COV +121",
       "total": "O/U 2.5"
@@ -52,6 +47,11 @@
       "matchup": "Leeds United @ Manchester City",
       "moneyline": "MAN -145",
       "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Sunderland @ Liverpool",
+      "moneyline": "LIV -295",
+      "total": "O/U 3.5"
     }
   ],
   "baseball": [
@@ -175,13 +175,13 @@
       "league": "EPL",
       "away": "MNC",
       "home": "ARS",
-      "awayScore": "1",
-      "homeScore": "1",
-      "status": "48'"
+      "awayScore": "2",
+      "homeScore": "2",
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-11-29T17:37:41.534776+00:00",
+  "lastUpdated": "2026-11-29T23:55:32.993939+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
