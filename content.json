@@ -29,29 +29,29 @@
   ],
   "market": [
     {
-      "matchup": "Crystal Palace @ Chelsea",
-      "moneyline": "CHE -178",
+      "matchup": "Fulham @ Tottenham Hotspur",
+      "moneyline": "TOT -115",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Liverpool @ Chelsea",
+      "moneyline": "CHE +210",
       "total": "O/U 3.5"
     },
     {
-      "matchup": "Nottingham Forest @ Hull City",
-      "moneyline": "HUL +275",
+      "matchup": "Crystal Palace @ Aston Villa",
+      "moneyline": "AST -145",
       "total": "O/U 2.5"
     },
     {
-      "matchup": "Leeds United @ Manchester City",
-      "moneyline": "MAN -145",
+      "matchup": "Hull City @ Bournemouth",
+      "moneyline": "BOU -235",
       "total": "O/U 2.5"
     },
     {
-      "matchup": "Sunderland @ Liverpool",
-      "moneyline": "LIV -295",
+      "matchup": "Coventry City @ Manchester United",
+      "moneyline": "MAN -200",
       "total": "O/U 3.5"
-    },
-    {
-      "matchup": "Arsenal @ Brentford",
-      "moneyline": "BRE +270",
-      "total": "O/U 2.5"
     }
   ],
   "baseball": [
@@ -133,71 +133,15 @@
   "liveScores": [
     {
       "league": "EPL",
-      "away": "CRY",
-      "home": "CHE",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
-    },
-    {
-      "league": "EPL",
-      "away": "NFO",
-      "home": "HUL",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
-    },
-    {
-      "league": "EPL",
-      "away": "SUN",
-      "home": "LIV",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
-    },
-    {
-      "league": "EPL",
-      "away": "LEE",
-      "home": "MNC",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
-    },
-    {
-      "league": "EPL",
-      "away": "BHA",
-      "home": "BOU",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
-    },
-    {
-      "league": "EPL",
-      "away": "EVE",
-      "home": "AVL",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
-    },
-    {
-      "league": "EPL",
-      "away": "ARS",
-      "home": "BRE",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
-    },
-    {
-      "league": "EPL",
-      "away": "MAN",
-      "home": "NEW",
+      "away": "FUL",
+      "home": "TOT",
       "awayScore": "0",
       "homeScore": "0",
       "status": "Scheduled"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-02T15:00:16.456374+00:00",
+  "lastUpdated": "2026-12-03T19:26:25.354837+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
@@ -229,7 +173,6 @@
     }
   ],
   "scoreArchive": {
-    "2026-11-03": [],
     "2026-11-04": [],
     "2026-11-05": [],
     "2026-11-06": [],
@@ -258,7 +201,8 @@
     "2026-11-29": [],
     "2026-11-30": [],
     "2026-12-01": [],
-    "2026-12-02": []
+    "2026-12-02": [],
+    "2026-12-03": []
   },
   "transferBuzz": [
     {
