@@ -29,28 +29,28 @@
   ],
   "market": [
     {
-      "matchup": "Liverpool @ Chelsea",
-      "moneyline": "CHE +210",
-      "total": "O/U 3.5"
-    },
-    {
-      "matchup": "Crystal Palace @ Aston Villa",
-      "moneyline": "AST -145",
+      "matchup": "Manchester City @ Brentford",
+      "moneyline": "BRE +200",
       "total": "O/U 2.5"
     },
     {
-      "matchup": "Hull City @ Bournemouth",
-      "moneyline": "BOU -235",
+      "matchup": "Fulham @ Everton",
+      "moneyline": "EVE +125",
       "total": "O/U 2.5"
     },
     {
-      "matchup": "Coventry City @ Manchester United",
-      "moneyline": "MAN -200",
-      "total": "O/U 3.5"
+      "matchup": "Sunderland @ Newcastle United",
+      "moneyline": "NEW -130",
+      "total": "O/U 2.5"
     },
     {
-      "matchup": "Ipswich Town @ Leeds United",
-      "moneyline": "LEE -210",
+      "matchup": "Arsenal @ Tottenham Hotspur",
+      "moneyline": "TOT +260",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Brentford @ Fulham",
+      "moneyline": "FUL +154",
       "total": "O/U 2.5"
     }
   ],
@@ -136,40 +136,40 @@
       "away": "LIV",
       "home": "CHE",
       "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "homeScore": "3",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "HUL",
       "home": "BOU",
-      "awayScore": "0",
+      "awayScore": "2",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "CRY",
       "home": "AVL",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "3",
+      "homeScore": "3",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "IPS",
       "home": "LEE",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "2",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "COV",
       "home": "MAN",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "3",
+      "status": "FT"
     },
     {
       "league": "EPL",
@@ -177,7 +177,7 @@
       "home": "NFO",
       "awayScore": "0",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     },
     {
       "league": "EPL",
@@ -185,11 +185,11 @@
       "home": "BRE",
       "awayScore": "0",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "16'"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-05T11:43:28.596416+00:00",
+  "lastUpdated": "2026-12-05T20:16:25.582298+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
@@ -221,7 +221,6 @@
     }
   ],
   "scoreArchive": {
-    "2026-11-05": [],
     "2026-11-06": [],
     "2026-11-07": [],
     "2026-11-08": [],
@@ -250,11 +249,12 @@
     "2026-12-01": [],
     "2026-12-02": [],
     "2026-12-03": [],
-    "2026-12-04": []
+    "2026-12-04": [],
+    "2026-12-05": []
   },
   "transferBuzz": [
     {
-      "title": "All done deals from September-November 2026",
+      "title": "All done deals from September-December 2026",
       "link": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
       "confirmed": false
     }
