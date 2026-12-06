@@ -29,21 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Fulham @ Everton",
-      "moneyline": "EVE +125",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Sunderland @ Newcastle United",
-      "moneyline": "NEW -130",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Arsenal @ Tottenham Hotspur",
-      "moneyline": "TOT +260",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Brentford @ Fulham",
       "moneyline": "FUL +154",
       "total": "O/U 2.5"
@@ -51,6 +36,21 @@
     {
       "matchup": "Newcastle United @ Ipswich Town",
       "moneyline": "IPS +197",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Leeds United @ Liverpool",
+      "moneyline": "LIV -127",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Chelsea @ Manchester City",
+      "moneyline": "MAN -202",
+      "total": "O/U 3.5"
+    },
+    {
+      "matchup": "Bournemouth @ Arsenal",
+      "moneyline": "ARS -175",
       "total": "O/U 2.5"
     }
   ],
@@ -135,29 +135,29 @@
       "league": "EPL",
       "away": "FUL",
       "home": "EVE",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "2",
+      "homeScore": "2",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "SUN",
       "home": "NEW",
-      "awayScore": "0",
+      "awayScore": "1",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "ARS",
       "home": "TOT",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "1",
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-06T11:40:16.193531+00:00",
+  "lastUpdated": "2026-12-06T20:17:32.668217+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
@@ -189,7 +189,6 @@
     }
   ],
   "scoreArchive": {
-    "2026-11-06": [],
     "2026-11-07": [],
     "2026-11-08": [],
     "2026-11-09": [],
@@ -218,7 +217,8 @@
     "2026-12-02": [],
     "2026-12-03": [],
     "2026-12-04": [],
-    "2026-12-05": []
+    "2026-12-05": [],
+    "2026-12-06": []
   },
   "transferBuzz": [
     {
