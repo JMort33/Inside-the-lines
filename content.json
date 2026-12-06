@@ -29,11 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Manchester City @ Brentford",
-      "moneyline": "BRE +200",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Fulham @ Everton",
       "moneyline": "EVE +125",
       "total": "O/U 2.5"
@@ -51,6 +46,11 @@
     {
       "matchup": "Brentford @ Fulham",
       "moneyline": "FUL +154",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Newcastle United @ Ipswich Town",
+      "moneyline": "IPS +197",
       "total": "O/U 2.5"
     }
   ],
@@ -183,13 +183,13 @@
       "league": "EPL",
       "away": "MNC",
       "home": "BRE",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "16'"
+      "awayScore": "1",
+      "homeScore": "1",
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-05T20:16:25.582298+00:00",
+  "lastUpdated": "2026-12-06T02:13:04.285928+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
