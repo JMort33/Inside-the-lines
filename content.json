@@ -133,63 +133,31 @@
   "liveScores": [
     {
       "league": "EPL",
-      "away": "LIV",
-      "home": "CHE",
-      "awayScore": "0",
-      "homeScore": "3",
-      "status": "FT"
-    },
-    {
-      "league": "EPL",
-      "away": "HUL",
-      "home": "BOU",
-      "awayScore": "2",
-      "homeScore": "0",
-      "status": "FT"
-    },
-    {
-      "league": "EPL",
-      "away": "CRY",
-      "home": "AVL",
-      "awayScore": "3",
-      "homeScore": "3",
-      "status": "FT"
-    },
-    {
-      "league": "EPL",
-      "away": "IPS",
-      "home": "LEE",
-      "awayScore": "1",
-      "homeScore": "2",
-      "status": "FT"
-    },
-    {
-      "league": "EPL",
-      "away": "COV",
-      "home": "MAN",
-      "awayScore": "1",
-      "homeScore": "3",
-      "status": "FT"
-    },
-    {
-      "league": "EPL",
-      "away": "BHA",
-      "home": "NFO",
+      "away": "FUL",
+      "home": "EVE",
       "awayScore": "0",
       "homeScore": "0",
-      "status": "FT"
+      "status": "Scheduled"
     },
     {
       "league": "EPL",
-      "away": "MNC",
-      "home": "BRE",
-      "awayScore": "1",
-      "homeScore": "1",
-      "status": "FT"
+      "away": "SUN",
+      "home": "NEW",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "ARS",
+      "home": "TOT",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-06T02:13:04.285928+00:00",
+  "lastUpdated": "2026-12-06T11:40:16.193531+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
