@@ -29,29 +29,29 @@
   ],
   "market": [
     {
-      "matchup": "Brentford @ Fulham",
-      "moneyline": "FUL +154",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Newcastle United @ Ipswich Town",
-      "moneyline": "IPS +197",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Leeds United @ Liverpool",
-      "moneyline": "LIV -127",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Chelsea @ Manchester City",
-      "moneyline": "MAN -202",
-      "total": "O/U 3.5"
-    },
-    {
       "matchup": "Bournemouth @ Arsenal",
       "moneyline": "ARS -175",
       "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Everton @ Brighton and Hove Albion",
+      "moneyline": "BRI -132",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Nottingham Forest @ Sunderland",
+      "moneyline": "SUN +270",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Aston Villa @ Coventry City",
+      "moneyline": "COV +285",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Manchester United @ Crystal Palace",
+      "moneyline": "CRY +212",
+      "total": "O/U 3.5"
     }
   ],
   "baseball": [
@@ -135,17 +135,17 @@
       "league": "EPL",
       "away": "BRE",
       "home": "FUL",
-      "awayScore": "0",
+      "awayScore": "2",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "NEW",
       "home": "IPS",
-      "awayScore": "0",
+      "awayScore": "3",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     },
     {
       "league": "EPL",
@@ -153,19 +153,19 @@
       "home": "LIV",
       "awayScore": "0",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "CHE",
       "home": "MNC",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "3",
+      "homeScore": "3",
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-12T14:33:24.985284+00:00",
+  "lastUpdated": "2026-12-13T05:53:45.336843+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
