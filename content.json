@@ -29,28 +29,28 @@
   ],
   "market": [
     {
-      "matchup": "Coventry City @ Bournemouth",
-      "moneyline": "BOU -235",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Fulham @ Leeds United",
-      "moneyline": "LEE -126",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Hull City @ Manchester City",
-      "moneyline": "MAN -450",
+      "matchup": "Ipswich Town @ Brighton and Hove Albion",
+      "moneyline": "BRI -330",
       "total": "O/U 3.5"
     },
     {
-      "matchup": "Tottenham Hotspur @ Liverpool",
-      "moneyline": "LIV -115",
+      "matchup": "Crystal Palace @ Sunderland",
+      "moneyline": "SUN +140",
       "total": "O/U 2.5"
     },
     {
-      "matchup": "Ipswich Town @ Brighton and Hove Albion",
-      "moneyline": "BRI -330",
+      "matchup": "Everton @ Nottingham Forest",
+      "moneyline": "NOT +118",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Manchester United @ Arsenal",
+      "moneyline": "ARS -270",
+      "total": "O/U 3.5"
+    },
+    {
+      "matchup": "Aston Villa @ Chelsea",
+      "moneyline": "CHE +101",
       "total": "O/U 3.5"
     }
   ],
@@ -145,15 +145,15 @@
       "home": "BOU",
       "awayScore": "1",
       "homeScore": "1",
-      "status": "90'+6'"
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "FUL",
       "home": "LEE",
       "awayScore": "0",
-      "homeScore": "2",
-      "status": "89'"
+      "homeScore": "3",
+      "status": "FT"
     },
     {
       "league": "EPL",
@@ -161,19 +161,19 @@
       "home": "MNC",
       "awayScore": "1",
       "homeScore": "2",
-      "status": "90'"
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "TOT",
       "home": "LIV",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "2",
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-19T16:52:52.683188+00:00",
+  "lastUpdated": "2026-12-19T21:07:04.687283+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
