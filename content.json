@@ -29,21 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Ipswich Town @ Brighton and Hove Albion",
-      "moneyline": "BRI -330",
-      "total": "O/U 3.5"
-    },
-    {
-      "matchup": "Crystal Palace @ Sunderland",
-      "moneyline": "SUN +140",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Everton @ Nottingham Forest",
-      "moneyline": "NOT +118",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Manchester United @ Arsenal",
       "moneyline": "ARS -270",
       "total": "O/U 3.5"
@@ -52,6 +37,21 @@
       "matchup": "Aston Villa @ Chelsea",
       "moneyline": "CHE +101",
       "total": "O/U 3.5"
+    },
+    {
+      "matchup": "Leeds United @ Aston Villa",
+      "moneyline": "AST +125",
+      "total": ""
+    },
+    {
+      "matchup": "Bournemouth @ Tottenham Hotspur",
+      "moneyline": "TOT +110",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Brentford @ Ipswich Town",
+      "moneyline": "IPS +300",
+      "total": "O/U 2.5"
     }
   ],
   "baseball": [
@@ -136,36 +136,36 @@
       "away": "IPS",
       "home": "BHA",
       "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "homeScore": "4",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "EVE",
       "home": "NFO",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "2",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "CRY",
       "home": "SUN",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "2",
+      "homeScore": "2",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "MAN",
       "home": "ARS",
       "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "homeScore": "2",
+      "status": "38'"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-20T11:55:13.783189+00:00",
+  "lastUpdated": "2026-12-20T17:07:33.834380+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
@@ -197,7 +197,6 @@
     }
   ],
   "scoreArchive": {
-    "2026-11-20": [],
     "2026-11-21": [],
     "2026-11-22": [],
     "2026-11-23": [],
@@ -226,7 +225,8 @@
     "2026-12-16": [],
     "2026-12-17": [],
     "2026-12-18": [],
-    "2026-12-19": []
+    "2026-12-19": [],
+    "2026-12-20": []
   },
   "transferBuzz": [
     {
