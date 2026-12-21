@@ -29,11 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Aston Villa @ Chelsea",
-      "moneyline": "CHE +101",
-      "total": "O/U 3.5"
-    },
-    {
       "matchup": "Leeds United @ Aston Villa",
       "moneyline": "AST +125",
       "total": ""
@@ -51,6 +46,11 @@
     {
       "matchup": "Brighton and Hove Albion @ Fulham",
       "moneyline": "FUL +290",
+      "total": ""
+    },
+    {
+      "matchup": "Sunderland @ Everton",
+      "moneyline": "EVE -125",
       "total": ""
     }
   ],
@@ -135,13 +135,13 @@
       "league": "EPL",
       "away": "AVL",
       "home": "CHE",
-      "awayScore": "0",
+      "awayScore": "2",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-21T14:51:13.596507+00:00",
+  "lastUpdated": "2026-12-21T22:28:13.506113+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
