@@ -133,15 +133,63 @@
   "liveScores": [
     {
       "league": "EPL",
-      "away": "AVL",
-      "home": "CHE",
-      "awayScore": "2",
+      "away": "LEE",
+      "home": "AVL",
+      "awayScore": "0",
       "homeScore": "0",
-      "status": "FT"
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "SUN",
+      "home": "EVE",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "BHA",
+      "home": "FUL",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "BRE",
+      "home": "IPS",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "BOU",
+      "home": "TOT",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "LIV",
+      "home": "HUL",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "MNC",
+      "home": "NEW",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-22T22:54:58.469898+00:00",
+  "lastUpdated": "2026-12-23T05:44:04.811399+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
