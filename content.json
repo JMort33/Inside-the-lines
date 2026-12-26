@@ -29,11 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Liverpool @ Hull City",
-      "moneyline": "HUL +345",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Manchester City @ Newcastle United",
       "moneyline": "NEW +255",
       "total": "O/U 3.5"
@@ -51,6 +46,11 @@
     {
       "matchup": "Arsenal @ Crystal Palace",
       "moneyline": "CRY +580",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Brighton and Hove Albion @ Tottenham Hotspur",
+      "moneyline": "TOT +170",
       "total": "O/U 2.5"
     }
   ],
@@ -175,21 +175,21 @@
       "league": "EPL",
       "away": "LIV",
       "home": "HUL",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "5'"
+      "awayScore": "1",
+      "homeScore": "1",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "MNC",
       "home": "NEW",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "2",
+      "homeScore": "1",
+      "status": "78'"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-26T17:35:39.504861+00:00",
+  "lastUpdated": "2026-12-26T21:37:55.515306+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
