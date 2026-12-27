@@ -29,11 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Manchester City @ Newcastle United",
-      "moneyline": "NEW +255",
-      "total": "O/U 3.5"
-    },
-    {
       "matchup": "Chelsea @ Coventry City",
       "moneyline": "COV +360",
       "total": "O/U 2.5"
@@ -51,6 +46,11 @@
     {
       "matchup": "Brighton and Hove Albion @ Tottenham Hotspur",
       "moneyline": "TOT +170",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Leeds United @ Hull City",
+      "moneyline": "HUL +330",
       "total": "O/U 2.5"
     }
   ],
@@ -185,11 +185,11 @@
       "home": "NEW",
       "awayScore": "2",
       "homeScore": "1",
-      "status": "78'"
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-26T21:37:55.515306+00:00",
+  "lastUpdated": "2026-12-27T05:23:03.421515+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
