@@ -29,16 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Chelsea @ Coventry City",
-      "moneyline": "COV +360",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Nottingham Forest @ Manchester United",
-      "moneyline": "MAN +105",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Arsenal @ Crystal Palace",
       "moneyline": "CRY +580",
       "total": "O/U 2.5"
@@ -51,6 +41,16 @@
     {
       "matchup": "Leeds United @ Hull City",
       "moneyline": "HUL +330",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Manchester City @ Everton",
+      "moneyline": "EVE +370",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Arsenal @ Fulham",
+      "moneyline": "FUL +500",
       "total": "O/U 2.5"
     }
   ],
@@ -135,17 +135,17 @@
       "league": "EPL",
       "away": "CHE",
       "home": "COV",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "3",
+      "homeScore": "1",
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "NFO",
       "home": "MAN",
       "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "homeScore": "2",
+      "status": "FT"
     },
     {
       "league": "EPL",
@@ -153,11 +153,11 @@
       "home": "CRY",
       "awayScore": "0",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "33'"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-27T12:58:24.519233+00:00",
+  "lastUpdated": "2026-12-27T19:33:47.081469+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
@@ -189,7 +189,6 @@
     }
   ],
   "scoreArchive": {
-    "2026-11-27": [],
     "2026-11-28": [],
     "2026-11-29": [],
     "2026-11-30": [],
@@ -218,7 +217,8 @@
     "2026-12-23": [],
     "2026-12-24": [],
     "2026-12-25": [],
-    "2026-12-26": []
+    "2026-12-26": [],
+    "2026-12-27": []
   },
   "transferBuzz": [
     {
