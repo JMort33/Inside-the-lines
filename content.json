@@ -133,31 +133,31 @@
   "liveScores": [
     {
       "league": "EPL",
-      "away": "CHE",
-      "home": "COV",
-      "awayScore": "3",
-      "homeScore": "1",
-      "status": "FT"
-    },
-    {
-      "league": "EPL",
-      "away": "NFO",
-      "home": "MAN",
+      "away": "LEE",
+      "home": "HUL",
       "awayScore": "0",
-      "homeScore": "2",
-      "status": "FT"
+      "homeScore": "0",
+      "status": "Scheduled"
     },
     {
       "league": "EPL",
-      "away": "ARS",
-      "home": "CRY",
-      "awayScore": "1",
-      "homeScore": "1",
-      "status": "FT"
+      "away": "BHA",
+      "home": "TOT",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
+    },
+    {
+      "league": "EPL",
+      "away": "MNC",
+      "home": "EVE",
+      "awayScore": "0",
+      "homeScore": "0",
+      "status": "Scheduled"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-28T00:51:18.692502+00:00",
+  "lastUpdated": "2026-12-28T11:07:23.424833+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
