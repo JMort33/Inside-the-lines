@@ -29,11 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Arsenal @ Crystal Palace",
-      "moneyline": "CRY +580",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Brighton and Hove Albion @ Tottenham Hotspur",
       "moneyline": "TOT +170",
       "total": "O/U 2.5"
@@ -51,6 +46,11 @@
     {
       "matchup": "Arsenal @ Fulham",
       "moneyline": "FUL +500",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Bournemouth @ Crystal Palace",
+      "moneyline": "CRY +232",
       "total": "O/U 2.5"
     }
   ],
@@ -151,13 +151,13 @@
       "league": "EPL",
       "away": "ARS",
       "home": "CRY",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "33'"
+      "awayScore": "1",
+      "homeScore": "1",
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-27T19:33:47.081469+00:00",
+  "lastUpdated": "2026-12-28T00:51:18.692502+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
