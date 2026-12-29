@@ -29,21 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Brighton and Hove Albion @ Tottenham Hotspur",
-      "moneyline": "TOT +170",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Leeds United @ Hull City",
-      "moneyline": "HUL +330",
-      "total": "O/U 2.5"
-    },
-    {
-      "matchup": "Manchester City @ Everton",
-      "moneyline": "EVE +370",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Arsenal @ Fulham",
       "moneyline": "FUL +500",
       "total": "O/U 2.5"
@@ -51,6 +36,21 @@
     {
       "matchup": "Bournemouth @ Crystal Palace",
       "moneyline": "CRY +232",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Brentford @ Coventry City",
+      "moneyline": "COV +330",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Sunderland @ Manchester United",
+      "moneyline": "MAN -173",
+      "total": "O/U 2.5"
+    },
+    {
+      "matchup": "Nottingham Forest @ Newcastle United",
+      "moneyline": "NEW +108",
       "total": "O/U 2.5"
     }
   ],
@@ -135,17 +135,17 @@
       "league": "EPL",
       "away": "LEE",
       "home": "HUL",
-      "awayScore": "0",
+      "awayScore": "5",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     },
     {
       "league": "EPL",
       "away": "BHA",
       "home": "TOT",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "1",
+      "status": "FT"
     },
     {
       "league": "EPL",
@@ -153,11 +153,11 @@
       "home": "EVE",
       "awayScore": "0",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-29T17:04:17.511802+00:00",
+  "lastUpdated": "2026-12-29T23:22:55.416675+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
