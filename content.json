@@ -135,61 +135,61 @@
       "league": "EPL",
       "away": "BRE",
       "home": "COV",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "2",
+      "homeScore": "1",
+      "status": "80'"
     },
     {
       "league": "EPL",
       "away": "BOU",
       "home": "CRY",
-      "awayScore": "0",
+      "awayScore": "1",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "76'"
     },
     {
       "league": "EPL",
       "away": "ARS",
       "home": "FUL",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "2",
+      "homeScore": "1",
+      "status": "83'"
     },
     {
       "league": "EPL",
       "away": "SUN",
       "home": "MAN",
       "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "homeScore": "2",
+      "status": "81'"
     },
     {
       "league": "EPL",
       "away": "NFO",
       "home": "NEW",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "2",
+      "homeScore": "2",
+      "status": "81'"
     },
     {
       "league": "EPL",
       "away": "LIV",
       "home": "AVL",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "2",
+      "status": "45'+9'"
     },
     {
       "league": "EPL",
       "away": "CHE",
       "home": "IPS",
-      "awayScore": "0",
+      "awayScore": "1",
       "homeScore": "0",
-      "status": "Scheduled"
+      "status": "HT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-30T13:59:28.868012+00:00",
+  "lastUpdated": "2026-12-30T21:10:22.921031+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
@@ -221,7 +221,6 @@
     }
   ],
   "scoreArchive": {
-    "2026-11-30": [],
     "2026-12-01": [],
     "2026-12-02": [],
     "2026-12-03": [],
@@ -250,7 +249,8 @@
     "2026-12-26": [],
     "2026-12-27": [],
     "2026-12-28": [],
-    "2026-12-29": []
+    "2026-12-29": [],
+    "2026-12-30": []
   },
   "transferBuzz": [
     {
