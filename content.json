@@ -29,29 +29,29 @@
   ],
   "market": [
     {
-      "matchup": "Arsenal @ Fulham",
-      "moneyline": "FUL +500",
+      "matchup": "Everton @ Leeds United",
+      "moneyline": "LEE -126",
       "total": "O/U 2.5"
     },
     {
-      "matchup": "Bournemouth @ Crystal Palace",
-      "moneyline": "CRY +232",
-      "total": "O/U 2.5"
+      "matchup": "Manchester United @ Brighton and Hove Albion",
+      "moneyline": "BRI -122",
+      "total": "O/U 3.5"
     },
     {
-      "matchup": "Brentford @ Coventry City",
-      "moneyline": "COV +330",
-      "total": "O/U 2.5"
+      "matchup": "Ipswich Town @ Arsenal",
+      "moneyline": "ARS -649",
+      "total": "O/U 3.5"
     },
     {
-      "matchup": "Sunderland @ Manchester United",
-      "moneyline": "MAN -173",
-      "total": "O/U 2.5"
+      "matchup": "Crystal Palace @ Brentford",
+      "moneyline": "BRE -170",
+      "total": "O/U 3.5"
     },
     {
-      "matchup": "Nottingham Forest @ Newcastle United",
-      "moneyline": "NEW +108",
-      "total": "O/U 2.5"
+      "matchup": "Coventry City @ Liverpool",
+      "moneyline": "LIV -450",
+      "total": "O/U 3.5"
     }
   ],
   "baseball": [
@@ -133,63 +133,15 @@
   "liveScores": [
     {
       "league": "EPL",
-      "away": "BRE",
-      "home": "COV",
-      "awayScore": "2",
-      "homeScore": "1",
-      "status": "80'"
-    },
-    {
-      "league": "EPL",
-      "away": "BOU",
-      "home": "CRY",
-      "awayScore": "1",
-      "homeScore": "0",
-      "status": "76'"
-    },
-    {
-      "league": "EPL",
-      "away": "ARS",
-      "home": "FUL",
-      "awayScore": "2",
-      "homeScore": "1",
-      "status": "83'"
-    },
-    {
-      "league": "EPL",
-      "away": "SUN",
-      "home": "MAN",
+      "away": "EVE",
+      "home": "LEE",
       "awayScore": "0",
-      "homeScore": "2",
-      "status": "81'"
-    },
-    {
-      "league": "EPL",
-      "away": "NFO",
-      "home": "NEW",
-      "awayScore": "2",
-      "homeScore": "2",
-      "status": "81'"
-    },
-    {
-      "league": "EPL",
-      "away": "LIV",
-      "home": "AVL",
-      "awayScore": "1",
-      "homeScore": "2",
-      "status": "45'+9'"
-    },
-    {
-      "league": "EPL",
-      "away": "CHE",
-      "home": "IPS",
-      "awayScore": "1",
       "homeScore": "0",
-      "status": "HT"
+      "status": "Scheduled"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2026-12-30T21:10:22.921031+00:00",
+  "lastUpdated": "2026-12-31T05:56:30.686685+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
