@@ -141,7 +141,7 @@
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2027-01-01T06:24:00.712024+00:00",
+  "lastUpdated": "2027-01-01T17:14:46.427321+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
@@ -173,7 +173,6 @@
     }
   ],
   "scoreArchive": {
-    "2026-12-02": [],
     "2026-12-03": [],
     "2026-12-04": [],
     "2026-12-05": [],
@@ -202,12 +201,13 @@
     "2026-12-28": [],
     "2026-12-29": [],
     "2026-12-30": [],
-    "2026-12-31": []
+    "2026-12-31": [],
+    "2027-01-01": []
   },
   "transferBuzz": [
     {
-      "title": "All done deals from September-December 2026",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
+      "title": "All done deals from January 2027",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
       "confirmed": false
     }
   ]
