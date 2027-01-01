@@ -29,11 +29,6 @@
   ],
   "market": [
     {
-      "matchup": "Everton @ Leeds United",
-      "moneyline": "LEE -126",
-      "total": "O/U 2.5"
-    },
-    {
       "matchup": "Manchester United @ Brighton and Hove Albion",
       "moneyline": "BRI -122",
       "total": "O/U 3.5"
@@ -52,6 +47,11 @@
       "matchup": "Coventry City @ Liverpool",
       "moneyline": "LIV -450",
       "total": "O/U 3.5"
+    },
+    {
+      "matchup": "Fulham @ Nottingham Forest",
+      "moneyline": "NOT -116",
+      "total": "O/U 2.5"
     }
   ],
   "baseball": [
@@ -135,13 +135,13 @@
       "league": "EPL",
       "away": "EVE",
       "home": "LEE",
-      "awayScore": "0",
-      "homeScore": "0",
-      "status": "Scheduled"
+      "awayScore": "1",
+      "homeScore": "3",
+      "status": "FT"
     }
   ],
   "processedSubmissions": [],
-  "lastUpdated": "2027-01-01T17:14:46.427321+00:00",
+  "lastUpdated": "2027-01-01T23:26:54.659546+00:00",
   "golf": [
     {
       "type": "Weekend Preview",
